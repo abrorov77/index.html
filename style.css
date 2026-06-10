@@ -211,3 +211,25 @@ d1{
         background-color:#f9ece4 ;
         text-align: center;
     }
+    .kfc{
+        width: 99%;
+        height: 100px;
+        background-color: #F02228;
+        display: flex;
+        justify-content: space-around;
+       
+    }
+    .wow{
+        width: 99%;
+        height: 300px;
+        background-color: black;
+        color: white;
+        display: flex;
+        justify-content: space-around;
+    }
+    .wow1{
+        color: grey;
+    }
+    .wow1 p{
+        margin-top: 10px;
+    } 
